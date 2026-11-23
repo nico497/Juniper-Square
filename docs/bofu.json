@@ -3,7 +3,7 @@
   "title": "Bottom-of-funnel content tracker",
   "niche": "Investor management and fund administration software for private equity and real estate general partners",
   "you": "Juniper Square",
-  "generated": "2026-11-16T15:46:47+00:00",
+  "generated": "2026-11-23T18:06:58+00:00",
   "state_updated": "2026-10-19T07:15:25+00:00",
   "repo": "nico497/Juniper-Square"
  },
@@ -40,8 +40,8 @@
  "sites": [
   {
    "name": "Juniper Square",
-   "tracked": 745,
-   "considered": 590,
+   "tracked": 748,
+   "considered": 592,
    "own_pricing": null,
    "hubs": [
     "https://www.junipersquare.com/customers",
@@ -64,8 +64,8 @@
   },
   {
    "name": "SS&C GlobalOps",
-   "tracked": 1737,
-   "considered": 1736,
+   "tracked": 1747,
+   "considered": 1746,
    "own_pricing": null,
    "hubs": []
   },
@@ -85,8 +85,8 @@
   },
   {
    "name": "Agora",
-   "tracked": 472,
-   "considered": 454,
+   "tracked": 475,
+   "considered": 456,
    "own_pricing": "https://agorareal.com/pricing/",
    "hubs": [
     "https://agorareal.com/case-studies/"
@@ -114,8 +114,8 @@
   "Investcloud"
  ],
  "excluded": {
-  "templated pages": 154,
-  "webinars, glossary, events and category pages": 27
+  "templated pages": 155,
+  "webinars, glossary, events and category pages": 28
  },
  "pages": [
   {
@@ -641,6 +641,13 @@
    "site": "SS&C GlobalOps",
    "url": "https://www.ssctech.com/resources/form/quadrant-private-capital-case-study",
    "path": "/resources/form/quadrant-private-capital-case-study",
+   "type": "case",
+   "targets": []
+  },
+  {
+   "site": "SS&C GlobalOps",
+   "url": "https://www.ssctech.com/resources/form/seagate-technologies-case-study",
+   "path": "/resources/form/seagate-technologies-case-study",
    "type": "case",
    "targets": []
   },
