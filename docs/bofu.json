@@ -3,7 +3,7 @@
   "title": "Bottom-of-funnel content tracker",
   "niche": "Investor management and fund administration software for private equity and real estate general partners",
   "you": "Juniper Square",
-  "generated": "2026-11-23T18:06:58+00:00",
+  "generated": "2026-11-30T19:12:02+00:00",
   "state_updated": "2026-10-19T07:15:25+00:00",
   "repo": "nico497/Juniper-Square"
  },
@@ -40,7 +40,7 @@
  "sites": [
   {
    "name": "Juniper Square",
-   "tracked": 748,
+   "tracked": 749,
    "considered": 592,
    "own_pricing": null,
    "hubs": [
@@ -64,8 +64,8 @@
   },
   {
    "name": "SS&C GlobalOps",
-   "tracked": 1747,
-   "considered": 1746,
+   "tracked": 1757,
+   "considered": 1756,
    "own_pricing": null,
    "hubs": []
   },
@@ -85,8 +85,8 @@
   },
   {
    "name": "Agora",
-   "tracked": 475,
-   "considered": 456,
+   "tracked": 480,
+   "considered": 461,
    "own_pricing": "https://agorareal.com/pricing/",
    "hubs": [
     "https://agorareal.com/case-studies/"
@@ -114,7 +114,7 @@
   "Investcloud"
  ],
  "excluded": {
-  "templated pages": 155,
+  "templated pages": 156,
   "webinars, glossary, events and category pages": 28
  },
  "pages": [
@@ -1000,8 +1000,22 @@
   },
   {
    "site": "Agora",
+   "url": "https://agorareal.com/case-study/sandstone-investment-group-cuts-subscription-time-50-70-with-agora/",
+   "path": "/case-study/sandstone-investment-group-cuts-subscription-time-50-70-with-agora",
+   "type": "case",
+   "targets": []
+  },
+  {
+   "site": "Agora",
    "url": "https://agorareal.com/case-study/secured-debt-investments-achieving-operational-efficiency-with-agora/",
    "path": "/case-study/secured-debt-investments-achieving-operational-efficiency-with-agora",
+   "type": "case",
+   "targets": []
+  },
+  {
+   "site": "Agora",
+   "url": "https://agorareal.com/case-study/slate-properties-automates-50-75-of-investor-onboarding-with-agora/",
+   "path": "/case-study/slate-properties-automates-50-75-of-investor-onboarding-with-agora",
    "type": "case",
    "targets": []
   },
