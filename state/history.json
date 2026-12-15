@@ -335,6 +335,54 @@
      "pages": 479
     }
    }
+  },
+  {
+   "week": "2026-W51",
+   "date": "2026-12-15T01:36:33+00:00",
+   "sites": {
+    "Juniper Square": {
+     "new": 2,
+     "updated": 16,
+     "removed": 0,
+     "pages": 595
+    },
+    "Carta": {
+     "new": 0,
+     "updated": 0,
+     "removed": 0,
+     "pages": 0
+    },
+    "Allvue Systems": {
+     "new": 1,
+     "updated": 4,
+     "removed": 0,
+     "pages": 985
+    },
+    "SS&C GlobalOps": {
+     "new": 22,
+     "updated": 18,
+     "removed": 0,
+     "pages": 1769
+    },
+    "AppFolio Investment Manager": {
+     "new": 0,
+     "updated": 0,
+     "removed": 0,
+     "pages": 0
+    },
+    "InvestNext": {
+     "new": 10,
+     "updated": 16,
+     "removed": 0,
+     "pages": 343
+    },
+    "Agora": {
+     "new": 16,
+     "updated": 47,
+     "removed": 0,
+     "pages": 496
+    }
+   }
   }
  ]
 }

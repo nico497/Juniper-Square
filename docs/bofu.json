@@ -3,7 +3,7 @@
   "title": "Bottom-of-funnel content tracker",
   "niche": "Investor management and fund administration software for private equity and real estate general partners",
   "you": "Juniper Square",
-  "generated": "2026-11-30T19:12:02+00:00",
+  "generated": "2026-12-15T01:42:49+00:00",
   "state_updated": "2026-10-19T07:15:25+00:00",
   "repo": "nico497/Juniper-Square"
  },
@@ -40,8 +40,8 @@
  "sites": [
   {
    "name": "Juniper Square",
-   "tracked": 749,
-   "considered": 592,
+   "tracked": 753,
+   "considered": 594,
    "own_pricing": null,
    "hubs": [
     "https://www.junipersquare.com/customers",
@@ -57,15 +57,15 @@
   },
   {
    "name": "Allvue Systems",
-   "tracked": 985,
-   "considered": 984,
+   "tracked": 986,
+   "considered": 985,
    "own_pricing": null,
    "hubs": []
   },
   {
    "name": "SS&C GlobalOps",
-   "tracked": 1757,
-   "considered": 1756,
+   "tracked": 1779,
+   "considered": 1778,
    "own_pricing": null,
    "hubs": []
   },
@@ -78,15 +78,15 @@
   },
   {
    "name": "InvestNext",
-   "tracked": 297,
-   "considered": 291,
+   "tracked": 344,
+   "considered": 338,
    "own_pricing": "https://www.investnext.com/pricing/",
    "hubs": []
   },
   {
    "name": "Agora",
-   "tracked": 480,
-   "considered": 461,
+   "tracked": 497,
+   "considered": 477,
    "own_pricing": "https://agorareal.com/pricing/",
    "hubs": [
     "https://agorareal.com/case-studies/"
@@ -114,8 +114,8 @@
   "Investcloud"
  ],
  "excluded": {
-  "templated pages": 156,
-  "webinars, glossary, events and category pages": 28
+  "templated pages": 158,
+  "webinars, glossary, events and category pages": 29
  },
  "pages": [
   {
@@ -853,6 +853,13 @@
   },
   {
    "site": "Agora",
+   "url": "https://agorareal.com/case-study/arctrust-makes-a-seamless-move-from-appfolio-with-agora/",
+   "path": "/case-study/arctrust-makes-a-seamless-move-from-appfolio-with-agora",
+   "type": "case",
+   "targets": []
+  },
+  {
+   "site": "Agora",
    "url": "https://agorareal.com/case-study/area-real-estate-scales-a-growing-portfolio-with-a-lean-finance-team/",
    "path": "/case-study/area-real-estate-scales-a-growing-portfolio-with-a-lean-finance-team",
    "type": "case",
@@ -881,6 +888,13 @@
   },
   {
    "site": "Agora",
+   "url": "https://agorareal.com/case-study/cf-capital-leaves-syndication-pro-for-agora/",
+   "path": "/case-study/cf-capital-leaves-syndication-pro-for-agora",
+   "type": "case",
+   "targets": []
+  },
+  {
+   "site": "Agora",
    "url": "https://agorareal.com/case-study/conserve-holdings-automates-distributions-and-boosts-investor-confidence-with-agora/",
    "path": "/case-study/conserve-holdings-automates-distributions-and-boosts-investor-confidence-with-agora",
    "type": "case",
@@ -888,8 +902,22 @@
   },
   {
    "site": "Agora",
+   "url": "https://agorareal.com/case-study/direct-equity-source-saves-5-7-hours-a-week-on-investor-communications-with-agora/",
+   "path": "/case-study/direct-equity-source-saves-5-7-hours-a-week-on-investor-communications-with-agora",
+   "type": "case",
+   "targets": []
+  },
+  {
+   "site": "Agora",
    "url": "https://agorareal.com/case-study/discover-how-ppr-cut-investor-onboarding-time-from-days-to-15-minutes-using-agoras-comprehensive-investor-management-platform/",
    "path": "/case-study/discover-how-ppr-cut-investor-onboarding-time-from-days-to-15-minutes-using-agoras-comprehensive-investor-management-platform",
+   "type": "case",
+   "targets": []
+  },
+  {
+   "site": "Agora",
+   "url": "https://agorareal.com/case-study/doors-and-spaces-manages-3-5-more-deals-without-adding-headcount-with-agora/",
+   "path": "/case-study/doors-and-spaces-manages-3-5-more-deals-without-adding-headcount-with-agora",
    "type": "case",
    "targets": []
   },
@@ -918,6 +946,13 @@
    "site": "Agora",
    "url": "https://agorareal.com/case-study/helu-raises-3x-more-equity-with-agoras-intuitive-platform-and-personalized-service/",
    "path": "/case-study/helu-raises-3x-more-equity-with-agoras-intuitive-platform-and-personalized-service",
+   "type": "case",
+   "targets": []
+  },
+  {
+   "site": "Agora",
+   "url": "https://agorareal.com/case-study/hlo-group-automates-50-75-of-investor-onboarding-with-agora/",
+   "path": "/case-study/hlo-group-automates-50-75-of-investor-onboarding-with-agora",
    "type": "case",
    "targets": []
   },
@@ -986,6 +1021,13 @@
   },
   {
    "site": "Agora",
+   "url": "https://agorareal.com/case-study/moline-investment-management-switches-from-juniper-square-with-agora/",
+   "path": "/case-study/moline-investment-management-switches-from-juniper-square-with-agora",
+   "type": "case",
+   "targets": []
+  },
+  {
+   "site": "Agora",
    "url": "https://agorareal.com/case-study/olive-tree-management/",
    "path": "/case-study/olive-tree-management",
    "type": "case",
@@ -1021,8 +1063,22 @@
   },
   {
    "site": "Agora",
+   "url": "https://agorareal.com/case-study/strategic-value-bank-partners-chose-agora-over-juniper-square/",
+   "path": "/case-study/strategic-value-bank-partners-chose-agora-over-juniper-square",
+   "type": "case",
+   "targets": []
+  },
+  {
+   "site": "Agora",
    "url": "https://agorareal.com/case-study/suncrest-capital-streamlines-distribution-payments-and-k-1-delivery-with-agora/",
    "path": "/case-study/suncrest-capital-streamlines-distribution-payments-and-k-1-delivery-with-agora",
+   "type": "case",
+   "targets": []
+  },
+  {
+   "site": "Agora",
+   "url": "https://agorareal.com/case-study/trellis-capital-partners-leaves-appfolio-automates-50-75-of-investor-onboarding/",
+   "path": "/case-study/trellis-capital-partners-leaves-appfolio-automates-50-75-of-investor-onboarding",
    "type": "case",
    "targets": []
   },
@@ -1044,6 +1100,13 @@
    "site": "Agora",
    "url": "https://agorareal.com/case-study/verivest-scales-modern-fund-administration-through-strategic-partnership-with-agora-across-50-clients/",
    "path": "/case-study/verivest-scales-modern-fund-administration-through-strategic-partnership-with-agora-across-50-clients",
+   "type": "case",
+   "targets": []
+  },
+  {
+   "site": "Agora",
+   "url": "https://agorareal.com/case-study/vitae-capital-moves-from-appfolio-to-agora/",
+   "path": "/case-study/vitae-capital-moves-from-appfolio-to-agora",
    "type": "case",
    "targets": []
   },
